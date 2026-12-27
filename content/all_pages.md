@@ -22,6 +22,7 @@ Links to all sheet music pages.
 - [Sea of Stars](/sea_of_stars)
 - [PRAGMATA](/pragmata)
 - [Z.A.T.O.](/zato)
+- [PUKEY GODDESS SHOT TRICK](/pukey)
 
 ### ANIME & FILM
 

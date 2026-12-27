@@ -85,6 +85,7 @@ Alter Ego — amiko _(Alter Ego)_ / [Sheet Music](/media/other/Alter_ego_PB.pdf)
 Astrogirl — Tsukumo Sana, Ujico\*/Snail's House / [Sheet Music](/media/other/Astrogirl_PB.pdf) / [Piano Tutorial](https://youtu.be/FmjNZo-GvlI)  
 Dearest Hue (Main Theme) — Alkis Livathinos _(Hue)_ / [Sheet Music](</media/other/Dearest_Hue_(Main_Theme)_PB.pdf>) / [Piano Tutorial](https://youtu.be/XPuojBvQkdI)  
 Flowering — dareharu / [Sheet Music](/media/other/Flowering_PB.pdf) / [Piano Tutorial](https://youtu.be/kvhDhaZ_uqo)  
+For Two (feat. Kasane Teto) — lovebug / [Sheet Music](/media/other/For_Two_PB.pdf) / [Piano Tutorial](https://youtu.be/q5isIUQn1oA)  
 Forever Fall — Jeff Williams, Casey Lee Williams _(RWBY Volume 6)_ / [Sheet Music](/media/other/Forever_Fall_PB.pdf) / [Piano Tutorial](https://youtu.be/yPyotAhlx0c)  
 I'm Yours Forever — Hydelic, Noboru Mutoh _(Tetris Effect)_ / [Sheet Music](</media/other/I_m_Yours_Forever_(Trailer_Song)_PB.pdf>) / [Piano Tutorial](https://youtu.be/dIBcByzaoNE)  
 きみとそらをとぶ — 傘村トータ _(Project VOLTAGE)_ / [Sheet Music](/media/other/Fly_With_You_PB.pdf) / [Piano Tutorial](https://youtu.be/vB_ZPxkES_E)  
@@ -103,4 +104,4 @@ Vitality — Mittsies _(Helltaker)_ / [Sheet Music](/media/other/Vitality_PB.pdf
 
 **_Find Pianobin on [YouTube](https://www.youtube.com/pianobin)._**
 
-_Last updated 2026-07-24_
+_Last updated 2026-12-27_
